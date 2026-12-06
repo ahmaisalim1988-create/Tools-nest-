@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ToolNest – Free Online PDF, Image, Video &amp; AI Tools</title>
+<meta name="description" content="13 free online tools: Word to PDF, PDF to Word, compress PDF, PDF to JPG, remove background, AI writer and more.">
+<style>
+:root{--bg:#f7f8fc;--card:#fff;--tx:#14162b;--mu:#636880;--bd:#e4e7f2;--pr:#4f46e5;--pr2:#7c3aed;--soft:#eef0ff;--ok:#16a34a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1020;--card:#171a30;--tx:#eef0ff;--mu:#9aa0c0;--bd:#262a48;--soft:#222650;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1020;--card:#171a30;--tx:#eef0ff;--mu:#9aa0c0;--bd:#262a48;--soft:#222650;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px}
+.logo i{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--pr),var(--pr2));display:grid;place-items:center;color:#fff;font-style:normal;font-size:18px}
+nav{display:flex;gap:10px;align-items:center}
+nav a{color:var(--mu);text-decoration:none;font-weight:600;font-size:14px;padding:6px 10px}
+button{font:inherit;cursor:pointer}
+.ic{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;width:38px;height:38px}
+.hero{text-align:center;padding:48px 0 30px}
+.hero h1{font-size:clamp(32px,6vw,56px);line-height:1.1;margin:0 0 14px;font-weight:800;letter-spacing:-1px}
+.hero h1 span{background:linear-gradient(90deg,var(--pr),var(--pr2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);font-size:18px;max-width:560px;margin:0 auto 28px}
+.sb{display:flex;max-width:600px;margin:0 auto;background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:8px;box-shadow:0 10px 30px rgba(79,70,229,.12)}
+.sb input{flex:1;border:0;background:transparent;color:var(--tx);font:inherit;padding:8px 16px;outline:0;min-width:0}
+.btn{background:linear-gradient(135deg,var(--pr),var(--pr2));color:#fff;border:0;border-radius:999px;padding:10px 24px;font-weight:700}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:36px 0}
+.cat{border-radius:20px;padding:22px;color:#fff;cursor:pointer;border:0;text-align:left;display:block}
+.cat b{display:block;font-size:20px;margin:14px 0 2px}
+.cat small{opacity:.9;font-size:14px}
+.cat .n{float:right;background:rgba(255,255,255,.25);border-radius:999px;padding:3px 12px;font-size:13px}
+.cat .e{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center;font-size:22px}
+.c1{background:#6d5ae8}.c2{background:#f2641a}.c3{background:#1f7a80}.c4{background:#d6336c}
+canvas,.md img,.md video{max-width:100%;border-radius:10px;border:1px solid var(--bd)}.ck{background:repeating-conic-gradient(#ccc 0 25%,#fff 0 50%) 0 0/16px 16px;display:inline-block;border-radius:10px}.out{white-space:pre-wrap;background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:12px;min-height:60px;margin-top:10px;font-size:15px}.md select{background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px;font:inherit}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;background:var(--soft);border-radius:20px;padding:26px;text-align:center;margin-bottom:40px}
+.stats b{font-size:34px;color:var(--pr);display:block}.stats span{color:var(--mu);font-size:14px}
+h2{font-size:30px;text-align:center;margin:10px 0 24px}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.tab{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:7px 16px;font-weight:600;font-size:14px}
+.tab.on{background:var(--pr);color:#fff;border-color:var(--pr)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.t{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px;cursor:pointer;text-align:left;color:var(--tx);transition:.15s}
+.t:hover{transform:translateY(-3px);border-color:var(--pr);box-shadow:0 10px 24px rgba(79,70,229,.14)}
+.t .e{font-size:26px;background:var(--soft);width:48px;height:48px;border-radius:13px;display:grid;place-items:center;margin-bottom:10px}
+.t b{display:block}.t span{color:var(--mu);font-size:14px}
+.soon{opacity:.55;cursor:default}.soon:hover{transform:none;border-color:var(--bd);box-shadow:none}
+.tag{font-size:11px;background:var(--soft);color:var(--pr);border-radius:6px;padding:2px 7px;margin-left:6px;font-weight:700}
+footer{text-align:center;color:var(--mu);padding:40px 0 30px;font-size:14px;border-top:1px solid var(--bd);margin-top:50px}
+.ov{position:fixed;inset:0;background:rgba(10,12,30,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.ov.on{display:flex}
+.md{background:var(--card);border-radius:20px;width:100%;max-width:640px;max-height:90vh;overflow:auto;padding:24px;border:1px solid var(--bd)}
+.md h3{margin:0 0 4px;font-size:22px}.md p.d{color:var(--mu);margin:0 0 16px}
+.md textarea,.md input[type=text],.md input[type=number]{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:12px;font:inherit;margin-bottom:10px}
+.md textarea{min-height:140px;resize:vertical}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.sm{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:10px;padding:8px 14px;font-weight:600;font-size:14px}
+.sm.p{background:var(--pr);color:#fff;border-color:var(--pr)}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+.st div{background:var(--soft);border-radius:12px;padding:12px;text-align:center}.st b{font-size:22px;color:var(--pr);display:block}.st span{font-size:12px;color:var(--mu)}
+label{font-size:14px;color:var(--mu);display:block;margin-bottom:4px}
+.x{float:right}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:20;border-bottom:1px solid var(--bd)}.cats{margin-top:20px}@media(max-width:640px){nav a{display:none}}.fl{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}.fl a{color:var(--mu);text-decoration:none;font-weight:600}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.step{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:22px;text-align:center}.step i{font-style:normal;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--pr),var(--pr2));color:#fff;display:grid;place-items:center;font-weight:800;margin:0 auto 10px}.step span{color:var(--mu);font-size:14px}.sec{margin-top:64px}.sec>p.sub{text-align:center;color:var(--mu);max-width:560px;margin:-12px auto 24px}details{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 18px;margin-bottom:10px;max-width:760px;margin-left:auto;margin-right:auto}summary{font-weight:700;cursor:pointer}details p{color:var(--mu);margin:10px 0 0}.cta{background:linear-gradient(135deg,var(--pr),var(--pr2));color:#fff;border-radius:24px;padding:40px 20px;text-align:center}.cta h2{margin:0 0 8px}.cta a{display:inline-block;margin-top:14px;background:#fff;color:var(--pr);font-weight:700;border-radius:999px;padding:10px 24px;text-decoration:none}</style>
+</head><body><div class="w">
+<header><div class="logo"><i>⚡</i>ToolNest</div><nav><a href="#tools" data-c="All">All Tools</a><a href="#tools" data-c="PDF">PDF</a><a href="#tools" data-c="Image">Image</a><a href="#tools" data-c="Video">Video</a><a href="#tools" data-c="AI">AI</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><button class="ic" id="th" aria-label="Theme">🌓</button></nav></header>
+<section class="hero"><h1>Free Tools to Make <span>Work Simple</span></h1>
+<p>PDF, image, video aur AI tools — ek hi jagah. Files aapke browser me process hoti hain.</p>
+<div class="sb"><input id="q" type="search" placeholder="Search tools… (e.g. pdf, remove, essay)"><button class="btn" id="sbtn">Search</button></div></section>
+<section class="cats">
+<button class="cat c1" data-c="PDF"><span class="n">6 tools</span><div class="e">📄</div><b>PDF Tools</b><small>Convert, merge, compress</small></button>
+<button class="cat c2" data-c="Image"><span class="n">4 tools</span><div class="e">🖼️</div><b>Image Tools</b><small>Resize, remove background</small></button>
+<button class="cat c3" data-c="AI"><span class="n">3 tools</span><div class="e">✨</div><b>AI Tools</b><small>Write, essays, art</small></button>
+<button class="cat c4" data-c="Video"><span class="n">1 tool</span><div class="e">🎬</div><b>Video Tools</b><small>Capture frames</small></button></section>
+
+<section id="tools"><h2>All 13 Tools</h2><div class="tabs" id="tabs"></div><div class="grid" id="grid"></div></section>
+<section class="sec" id="how"><h2>How It Works</h2><p class="sub">Teen aasan steps — na sign-up, na software install.</p><div class="steps"><div class="step"><i>1</i><b>Tool chunein</b><br><span>13 tools me se apna kaam wala tool kholein.</span></div><div class="step"><i>2</i><b>File daalein</b><br><span>Apni file ya text add karke button dabayein.</span></div><div class="step"><i>3</i><b>Download karein</b><br><span>Result turant tayyar — save kar lein.</span></div></div></section>
+<section class="sec" id="why"><h2>Why ToolNest?</h2><div class="steps"><div class="step"><b>🔒 Private</b><br><span>PDF aur image tools aapke browser me chalte hain; files server par upload nahi hoti.</span></div><div class="step"><b>⚡ Fast</b><br><span>Koi queue ya wait nahi, turant processing.</span></div><div class="step"><b>📱 Har device par</b><br><span>Mobile, tablet aur computer — sab par smooth.</span></div></div></section>
+<section class="sec" id="faq"><h2>FAQ</h2><details><summary>Kya ye tools free hain?</summary><p>Haan, saare 13 tools free hain aur sign-up ki zarurat nahi.</p></details><details><summary>Kya meri files safe hain?</summary><p>PDF, image aur video tools files ko aapke browser me hi process karte hain. AI tools me sirf wahi text jaata hai jo aap likhte hain.</p></details><details><summary>PDF to Word se formatting kyun nahi aati?</summary><p>Ye tool sirf text nikalta hai. Tables, images aur scanned PDF ke liye professional OCR software behtar rahega.</p></details><details><summary>Remove Background aur Watermark kitna accurate hai?</summary><p>Ye simple, plain backgrounds par achha chalte hain. Complex photos me result limited ho sakta hai. Watermark sirf apni images se hi hatayein.</p></details><details><summary>AI Image Generator photo banata hai?</summary><p>Nahi, ye AI-drawn vector illustration (SVG) banata hai.</p></details></section>
+<section class="sec" id="contact"><div class="cta"><h2>Koi tool chahiye ya feedback dena hai?</h2><div style="opacity:.9">Humein batayein — hum naye tools jodte rehte hain.</div><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></div></section>
+<footer><div class="fl"><a href="#tools" data-c="PDF">PDF Tools</a><a href="#tools" data-c="Image">Image Tools</a><a href="#tools" data-c="Video">Video Tools</a><a href="#tools" data-c="AI">AI Tools</a></div>© 2026 ToolNest · Files aapke browser me process hoti hain</footer></div>
+<div class="ov" id="ov"><div class="md" id="md"></div></div>
+<script>
+var $=function(s){return document.querySelector(s)},C='https://cdnjs.cloudflare.com/ajax/libs/';
+var LIB={pdfjs:C+'pdf.js/3.11.174/pdf.min.js',jspdf:C+'jspdf/2.5.1/jspdf.umd.min.js',mam:C+'mammoth/1.6.0/mammoth.browser.min.js',plib:C+'pdf-lib/1.17.1/pdf-lib.min.js',docx:C+'docx/7.8.2/docx.min.js'},LP={};
+function L(k){return LP[k]||(LP[k]=new Promise(function(r,j){var s=document.createElement('script');s.src=LIB[k];s.onload=r;s.onerror=function(){j(new Error('Library load failed'))};document.head.appendChild(s)}))}
+function S(t,ok){var e=$('#st');if(e){e.textContent=t;e.style.color=ok?'var(--ok)':'var(--mu)'}}
+function tb(c,t,q){return new Promise(function(r){c.toBlob(r,t,q)})}
+function base(f){return f.name.replace(/\.[^.]+$/,'')}
+function kb(n){return (n/1024).toFixed(0)+' KB'}
+function dl(name,data){try{var b=data instanceof Blob?data:new Blob([data],{type:name.slice(-4)=='.svg'?'image/svg+xml':'text/plain'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},5000);S('Saved ✓ '+name,1)}catch(e){S('Download failed: '+(e.message||e))}}
+function fi(acc,mul){return '<input type="file" id="f" accept="'+acc+'"'+(mul?' multiple':'')+' style="margin-bottom:12px;width:100%">'}
+function rd(f){return f.arrayBuffer()}
+async function pdfOpen(f){await L('pdfjs');pdfjsLib.GlobalWorkerOptions.workerSrc=C+'pdf.js/3.11.174/pdf.worker.min.js';return pdfjsLib.getDocument({data:await rd(f)}).promise}
+async function pcv(pdf,i,sc){var p=await pdf.getPage(i),v=p.getViewport({scale:sc}),c=document.createElement('canvas');c.width=v.width;c.height=v.height;await p.render({canvasContext:c.getContext('2d'),viewport:v}).promise;return c}
+function img(f){return new Promise(function(r,j){var i=new Image();i.onload=function(){r(i)};i.onerror=j;i.src=URL.createObjectURL(f)})}
+/* ===== AI SETTINGS =====
+ AI tools (AI Write, Essay Writer, AI Image Generator) need a server.
+ Set AI_URL to your own backend endpoint. It receives POST {"prompt":"..."} and must return {"text":"..."}.
+ Never put secret API keys in this file. */
+var AI_URL='';
+async function askAI(p){if(!AI_URL)throw new Error('AI backend abhi connect nahi hai. Script me AI_URL set karein.');var r=await fetch(AI_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:p})});if(!r.ok)throw new Error('AI request failed ('+r.status+')');return (await r.json()).text}
+async function ai(m,prompt,out){out.textContent='Thinking…';try{out.textContent=await askAI(prompt)}catch(e){out.textContent=e.message}}
+var T=[
+{id:'w2p',n:'Word to PDF',e:'📘',c:'PDF',d:'Convert .docx to PDF'},
+{id:'p2w',n:'PDF to Word',e:'📝',c:'PDF',d:'Convert PDF text to .docx'},
+{id:'pdft',n:'PDF Tools',e:'🧰',c:'PDF',d:'Merge & split PDF files'},
+{id:'cpdf',n:'Compress PDF',e:'🗜️',c:'PDF',d:'Make PDF file size smaller'},
+{id:'p2j',n:'PDF to JPG',e:'🖼️',c:'PDF',d:'Turn PDF pages into images'},
+{id:'j2p',n:'JPG to PDF',e:'📄',c:'PDF',d:'Combine images into a PDF'},
+{id:'imgt',n:'Image Tools',e:'🎨',c:'Image',d:'Resize, convert & compress'},
+{id:'rbg',n:'Remove Background',e:'✂️',c:'Image',d:'Make plain backgrounds transparent'},
+{id:'rwm',n:'Remove Watermark',e:'🧽',c:'Image',d:'Erase marks from your own images'},
+{id:'vid',n:'Video Tools',e:'🎬',c:'Video',d:'Preview video & capture frames'},
+{id:'aiw',n:'AI Write',e:'✍️',c:'AI',d:'Emails, posts, captions & more'},
+{id:'aig',n:'AI Image Generator',e:'🪄',c:'AI',d:'Describe it, get vector art'},
+{id:'ess',n:'Essay Writer',e:'📚',c:'AI',d:'Structured essays on any topic'}];
+var cur='All',cats=['All','PDF','Image','Video','AI'];
+function draw(){var q=$('#q').value.toLowerCase().trim();
+$('#tabs').innerHTML=cats.map(function(c){return '<button class="tab'+(c==cur?' on':'')+'" data-c="'+c+'">'+c+'</button>'}).join('');
+var l=T.filter(function(t){return (cur=='All'||t.c==cur)&&(!q||(t.n+t.d).toLowerCase().indexOf(q)>-1)});
+$('#grid').innerHTML=l.length?l.map(function(t){return '<button class="t" data-id="'+t.id+'"><div class="e">'+t.e+'</div><b>'+t.n+(t.c=='AI'?'<i class="tag" style="font-style:normal">AI</i>':'')+'</b><span>'+t.d+'</span></button>'}).join(''):'<p style="grid-column:1/-1;text-align:center;color:var(--mu)">Koi tool nahi mila.</p>'}
+$('#tabs').onclick=function(e){if(e.target.dataset.c){cur=e.target.dataset.c;draw()}};
+$('#q').oninput=draw;$('#sbtn').onclick=function(){draw();$('#tools').scrollIntoView({behavior:'smooth'})};
+document.querySelectorAll('.cat').forEach(function(b){b.onclick=function(){cur=b.dataset.c;draw();$('#tools').scrollIntoView({behavior:'smooth'})}});
+$('#th').onclick=function(){var r=document.documentElement,d=r.dataset.theme=='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);r.dataset.theme=d?'light':'dark'};
+var P='<p id="st" style="color:var(--mu);font-size:14px;margin:10px 0 0"></p>';
+var X={
+w2p:function(m){m.insertAdjacentHTML('beforeend',fi('.docx')+'<button class="sm p" id="go">Convert to PDF</button>'+P);
+$('#go').onclick=async function(){var f=$('#f').files[0];if(!f)return S('Pehle .docx file chunein.');try{S('Converting…');await L('mam');await L('jspdf');var t=(await mammoth.extractRawText({arrayBuffer:await rd(f)})).value,d=new jspdf.jsPDF({unit:'pt',format:'a4'}),ls=d.setFontSize(11)&&d.splitTextToSize(t,500),y=60;ls.forEach(function(x){if(y>780){d.addPage();y=60}d.text(x,48,y);y+=16});await dl(base(f)+'.pdf',d.output('blob'))}catch(e){S('Error: '+e.message)}};
+m.insertAdjacentHTML('beforeend','<p class="d" style="margin-top:8px;font-size:13px">Note: text convert hota hai; images/complex formatting nahi.</p>')},
+p2w:function(m){m.insertAdjacentHTML('beforeend',fi('.pdf')+'<button class="sm p" id="go">Convert to Word</button>'+P);
+$('#go').onclick=async function(){var f=$('#f').files[0];if(!f)return S('Pehle PDF chunein.');try{S('Reading PDF…');var pdf=await pdfOpen(f);await L('docx');var ps=[];for(var i=1;i<=pdf.numPages;i++){var tc=await(await pdf.getPage(i)).getTextContent(),line='',y=null;tc.items.forEach(function(it){var yy=Math.round(it.transform[5]);if(y!==null&&Math.abs(yy-y)>3){ps.push(line);line=''}y=yy;line+=it.str+(it.hasEOL?' ':'')});ps.push(line)}
+var D=docx,doc=new D.Document({sections:[{children:ps.map(function(t){return new D.Paragraph({children:[new D.TextRun(t)]})})}]});await dl(base(f)+'.docx',await D.Packer.toBlob(doc))}catch(e){S('Error: '+e.message)}};
+m.insertAdjacentHTML('beforeend','<p class="d" style="margin-top:8px;font-size:13px">Note: sirf text nikalta hai; scanned PDF me kaam nahi karega.</p>')},
+pdft:function(m){m.insertAdjacentHTML('beforeend','<label>Merge: kai PDFs chunein</label>'+fi('.pdf',1)+'<button class="sm p" id="mg">Merge PDFs</button><hr style="border:0;border-top:1px solid var(--bd);margin:16px 0"><label>Split: ek PDF chunein, page range (e.g. 2-4)</label><input type="file" id="f2" accept=".pdf" style="margin-bottom:8px;width:100%"><input type="text" id="rg" placeholder="1-3"><button class="sm p" id="sp">Extract pages</button>'+P);
+$('#mg').onclick=async function(){var fs=$('#f').files;if(fs.length<2)return S('Kam se kam 2 PDF chunein.');try{S('Merging…');await L('plib');var o=await PDFLib.PDFDocument.create();for(var f of fs){var s=await PDFLib.PDFDocument.load(await rd(f));(await o.copyPages(s,s.getPageIndices())).forEach(function(p){o.addPage(p)})}await dl('merged.pdf',new Blob([await o.save()],{type:'application/pdf'}))}catch(e){S('Error: '+e.message)}};
+$('#sp').onclick=async function(){var f=$('#f2').files[0],r=$('#rg').value.split('-');if(!f)return S('PDF chunein.');try{await L('plib');var s=await PDFLib.PDFDocument.load(await rd(f)),a=+r[0],b=+(r[1]||r[0]);if(!(a>0&&b>=a&&b<=s.getPageCount()))return S('Range galat hai (1-'+s.getPageCount()+').');var o=await PDFLib.PDFDocument.create(),ix=[];for(var i=a-1;i<b;i++)ix.push(i);(await o.copyPages(s,ix)).forEach(function(p){o.addPage(p)});await dl('pages-'+a+'-'+b+'.pdf',new Blob([await o.save()],{type:'application/pdf'}))}catch(e){S('Error: '+e.message)}}},
+cpdf:function(m){m.insertAdjacentHTML('beforeend',fi('.pdf')+'<label>Quality</label><select id="ql"><option value=".5">Medium (smaller)</option><option value=".3">Low (smallest)</option><option value=".75">High</option></select> <button class="sm p" id="go">Compress</button>'+P+'<p class="d" style="margin-top:8px;font-size:13px">Pages image ban jate hain, isliye text select nahi hoga.</p>');
+$('#go').onclick=async function(){var f=$('#f').files[0];if(!f)return S('PDF chunein.');try{await L('jspdf');var pdf=await pdfOpen(f),q=+$('#ql').value,d=null;for(var i=1;i<=pdf.numPages;i++){S('Page '+i+'/'+pdf.numPages+'…');var c=await pcv(pdf,i,1.3),w=c.width*.75,h=c.height*.75;if(!d)d=new jspdf.jsPDF({unit:'pt',format:[w,h]});else d.addPage([w,h]);d.addImage(c.toDataURL('image/jpeg',q),'JPEG',0,0,w,h)}var b=d.output('blob');S(kb(f.size)+' → '+kb(b.size)+(b.size>=f.size?' (already small; original rakhein)':''),1);await dl(base(f)+'-compressed.pdf',b)}catch(e){S('Error: '+e.message)}}},
+p2j:function(m){m.insertAdjacentHTML('beforeend',fi('.pdf')+'<div class="row"><button class="sm p" id="go">Download page 1</button><button class="sm" id="all">All pages</button></div>'+P);
+async function run(all){var f=$('#f').files[0];if(!f)return S('PDF chunein.');try{var pdf=await pdfOpen(f),n=all?pdf.numPages:1;for(var i=1;i<=n;i++){S('Page '+i+'…');await dl(base(f)+'-'+i+'.jpg',await tb(await pcv(pdf,i,2),'image/jpeg',.92))}}catch(e){S('Error: '+e.message)}}
+$('#go').onclick=function(){run(0)};$('#all').onclick=function(){run(1)}},
+j2p:function(m){m.insertAdjacentHTML('beforeend',fi('image/*',1)+'<button class="sm p" id="go">Create PDF</button>'+P);
+$('#go').onclick=async function(){var fs=$('#f').files;if(!fs.length)return S('Images chunein.');try{await L('jspdf');var d=null;for(var f of fs){var im=await img(f),c=document.createElement('canvas');c.width=im.width;c.height=im.height;c.getContext('2d').drawImage(im,0,0);var w=im.width*.75,h=im.height*.75;if(!d)d=new jspdf.jsPDF({unit:'pt',format:[w,h]});else d.addPage([w,h]);d.addImage(c.toDataURL('image/jpeg',.9),'JPEG',0,0,w,h)}await dl('images.pdf',d.output('blob'))}catch(e){S('Error: '+e.message)}}},
+imgt:function(m){m.insertAdjacentHTML('beforeend',fi('image/*')+'<div class="row"><input type="number" id="w" placeholder="Width px (blank = same)" style="flex:1;margin:0"><select id="fm"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WEBP</option></select></div><label>Quality: <b id="qv">80</b>%</label><input type="range" id="q" min="10" max="100" value="80" style="width:100%;margin-bottom:12px"><button class="sm p" id="go">Process &amp; download</button>'+P);
+$('#q').oninput=function(){$('#qv').textContent=this.value};
+$('#go').onclick=async function(){var f=$('#f').files[0];if(!f)return S('Image chunein.');var im=await img(f),w=+$('#w').value||im.width,h=Math.round(im.height*w/im.width),c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(im,0,0,w,h);var t=$('#fm').value,b=await tb(c,t,$('#q').value/100);S(kb(f.size)+' → '+kb(b.size),1);await dl(base(f)+'-edited.'+t.split('/')[1].replace('jpeg','jpg'),b)}},
+rbg:function(m){m.insertAdjacentHTML('beforeend',fi('image/*')+'<label>Tolerance: <b id="tv">40</b></label><input type="range" id="tl" min="5" max="120" value="40" style="width:100%;margin-bottom:10px"><div class="row"><button class="sm p" id="go">Remove background</button><button class="sm" id="sv">Download PNG</button></div><div class="ck"><canvas id="cv" width="1" height="1"></canvas></div>'+P+'<p class="d" style="margin-top:8px;font-size:13px">Plain/solid backgrounds par best chalta hai (edges se colour match karta hai).</p>');
+var im;$('#tl').oninput=function(){$('#tv').textContent=this.value};
+$('#f').onchange=async function(){im=await img(this.files[0]);var c=$('#cv'),k=Math.min(1,700/im.width);c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height)};
+$('#go').onclick=function(){if(!im)return S('Image chunein.');var c=$('#cv'),x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);var W=c.width,H=c.height,D=x.getImageData(0,0,W,H),d=D.data,t=+$('#tl').value,v=new Uint8Array(W*H),st=[],ref=[d[0],d[1],d[2]];
+function ok(i){var a=d[i*4]-ref[0],b=d[i*4+1]-ref[1],e=d[i*4+2]-ref[2];return Math.sqrt(a*a+b*b+e*e)<t}
+for(var i=0;i<W;i++){st.push(i,(H-1)*W+i)}for(var j=0;j<H;j++){st.push(j*W,j*W+W-1)}
+while(st.length){var p=st.pop();if(v[p]||!ok(p))continue;v[p]=1;d[p*4+3]=0;var px=p%W;if(px>0)st.push(p-1);if(px<W-1)st.push(p+1);if(p>=W)st.push(p-W);if(p<W*(H-1))st.push(p+W)}
+x.putImageData(D,0,0);S('Done ✓',1)};
+$('#sv').onclick=async function(){if(!im)return;await dl('no-background.png',await tb($('#cv'),'image/png'))}},
+rwm:function(m){m.insertAdjacentHTML('beforeend',fi('image/*')+'<p class="d" style="margin:0 0 8px;font-size:13px">Sirf apni images par use karein. Image par watermark wali jagah drag karke select karein.</p><canvas id="cv" width="1" height="1" style="touch-action:none;cursor:crosshair"></canvas><div class="row" style="margin-top:10px"><button class="sm" id="ud">Undo</button><button class="sm p" id="sv">Download</button></div>'+P);
+var im,c=$('#cv'),x=c.getContext('2d'),s,hist=[];
+$('#f').onchange=async function(){im=await img(this.files[0]);var k=Math.min(1,700/im.width);c.width=im.width*k;c.height=im.height*k;x.drawImage(im,0,0,c.width,c.height);hist=[]};
+function pt(e){var r=c.getBoundingClientRect();return[(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]}
+c.onpointerdown=function(e){if(im){s=pt(e);c.setPointerCapture(e.pointerId)}};
+c.onpointerup=function(e){if(!s)return;var q=pt(e),a=Math.round(Math.min(s[0],q[0])),b=Math.round(Math.min(s[1],q[1])),w=Math.round(Math.abs(q[0]-s[0])),h=Math.round(Math.abs(q[1]-s[1]));s=null;if(w<4||h<4)return;hist.push(x.getImageData(0,0,c.width,c.height));var y0=Math.max(0,b-3),y1=Math.min(c.height-1,b+h+3),T=x.getImageData(a,y0,w,1).data,B=x.getImageData(a,y1,w,1).data,o=x.createImageData(w,h);
+for(var j=0;j<h;j++){var f=(j+3)/(h+6);for(var i=0;i<w;i++)for(var k=0;k<3;k++)o.data[(j*w+i)*4+k]=T[i*4+k]*(1-f)+B[i*4+k]*f;for(var i2=0;i2<w;i2++)o.data[(j*w+i2)*4+3]=255}x.putImageData(o,a,b);S('Erased. Aur areas select kar sakte hain.',1)};
+$('#ud').onclick=function(){if(hist.length)x.putImageData(hist.pop(),0,0)};
+$('#sv').onclick=async function(){if(im)await dl('cleaned.png',await tb(c,'image/png'))}},
+vid:function(m){m.insertAdjacentHTML('beforeend',fi('video/*')+'<video id="v" controls playsinline style="width:100%;display:none"></video><div class="row" style="margin-top:10px"><button class="sm p" id="go">Capture current frame (JPG)</button><select id="sp"><option>1</option><option>0.5</option><option>1.5</option><option>2</option></select></div><p id="inf" style="font-size:14px;color:var(--mu);margin:0"></p>'+P);
+$('#f').onchange=function(){var f=this.files[0],v=$('#v');v.src=URL.createObjectURL(f);v.style.display='block';v.onloadedmetadata=function(){$('#inf').textContent=v.videoWidth+'×'+v.videoHeight+' · '+Math.round(v.duration)+'s · '+(f.size/1048576).toFixed(1)+' MB'}};
+$('#sp').onchange=function(){$('#v').playbackRate=+this.value};
+$('#go').onclick=async function(){var v=$('#v');if(!v.videoWidth)return S('Video chunein.');var c=document.createElement('canvas');c.width=v.videoWidth;c.height=v.videoHeight;c.getContext('2d').drawImage(v,0,0);await dl('frame-'+Math.round(v.currentTime)+'s.jpg',await tb(c,'image/jpeg',.92))}},
+aiw:function(m){m.insertAdjacentHTML('beforeend','<textarea id="a" placeholder="Kya likhwana hai? e.g. Leave application for 2 days"></textarea><div class="row"><select id="tn"><option>Professional</option><option>Friendly</option><option>Persuasive</option><option>Casual</option></select><select id="ln"><option>English</option><option>Hindi</option><option>Hinglish</option></select><button class="sm p" id="go">Write</button></div><div class="out" id="o"></div>');
+$('#go').onclick=function(){var a=$('#a').value.trim();if(a)ai(m,'Write the following. Tone: '+$('#tn').value+'. Language: '+$('#ln').value+'. Output only the final text, no preamble.\n\nRequest: '+a,$('#o'))}},
+ess:function(m){m.insertAdjacentHTML('beforeend','<input type="text" id="a" placeholder="Essay topic, e.g. Impact of social media on students"><div class="row"><select id="wd"><option>300</option><option>500</option><option>800</option><option>1200</option></select><select id="lv"><option>School</option><option>College</option><option>Academic</option></select><button class="sm p" id="go">Write essay</button></div><div class="out" id="o"></div>');
+$('#go').onclick=function(){var a=$('#a').value.trim();if(a)ai(m,'Write a well-structured essay (title, introduction, body paragraphs, conclusion) of about '+$('#wd').value+' words at '+$('#lv').value+' level on: '+a+'. Plain text, no markdown symbols.',$('#o'))}},
+aig:function(m){m.insertAdjacentHTML('beforeend','<textarea id="a" style="min-height:80px" placeholder="Describe the image, e.g. a sunset over mountains with a lake"></textarea><button class="sm p" id="go">Generate</button><div id="r" style="margin-top:12px;text-align:center"></div><button class="sm" id="sv" style="display:none;margin-top:10px">Download SVG</button>'+P+'<p class="d" style="margin-top:8px;font-size:13px">Yeh AI-drawn vector illustration banata hai, photo-realistic image nahi.</p>');
+var svg='';$('#go').onclick=async function(){var a=$('#a').value.trim();if(!a)return;S('Drawing…');try{var r={text:await askAI('Create a beautiful, detailed SVG illustration of: '+a+'. Use viewBox="0 0 800 600", gradients and layered shapes. Output ONLY raw SVG code starting with <svg and ending with </svg>. No scripts, no external references.')};var t=r.text,i=t.indexOf('<svg'),j=t.lastIndexOf('</svg>');if(i<0||j<0)return S('Try again with a different prompt.');svg=t.slice(i,j+6).replace(/<script[\s\S]*?<\/script>/gi,'');$('#r').innerHTML='<img alt="generated" src="data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)+'">';$('#sv').style.display='inline-block';S('Done ✓',1)}catch(e){S('Error: '+(e.message||e))}};
+$('#sv').onclick=function(){dl('ai-image.svg',svg)}}
+};
+$('#grid').onclick=function(e){var b=e.target.closest('.t');if(!b)return;var t=T.filter(function(x){return x.id==b.dataset.id})[0],m=$('#md');m.innerHTML='<button class="sm x" id="cl">✕</button><h3>'+t.e+' '+t.n+'</h3><p class="d">'+t.d+'</p>';X[t.id](m);$('#ov').classList.add('on');$('#cl').onclick=cls};
+function cls(){$('#ov').classList.remove('on')}
+$('#ov').onclick=function(e){if(e.target.id=='ov')cls()};document.querySelectorAll('[data-c]').forEach(function(a){if(a.tagName=='A')a.onclick=function(){cur=a.dataset.c;draw()}});
+draw();
+</script></body></html>
